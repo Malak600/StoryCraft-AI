@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+pydantic
+numpy
+textstat
+better-profanity
+pyphen
+edge-tts
